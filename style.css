@@ -1,0 +1,35 @@
+textarea {
+            resize: nome;
+        }
+
+        
+button {
+    width: 100%;              
+    padding: 12px;            
+    border: none;             
+    border-radius: 5px;       
+    font-size: 16px;          
+    cursor: pointer;         
+    margin: 5px 0;            
+  }
+  
+  
+  .btn-enviar {
+    background-color: #007BFF; 
+    color: white;
+  }
+  
+  .btn-enviar:hover {
+    background-color: #0056b3;
+  }
+  
+  
+  .btn-limpar {
+    background-color: #1E90FF;
+    color: white;
+  }
+  
+  .btn-limpar:hover {
+    background-color: #104E8B; 
+  }
+  
